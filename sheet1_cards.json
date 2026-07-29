@@ -1,0 +1,362 @@
+[
+  {
+    "it": "ESSERE",
+    "cs": "BÝT",
+    "it_pres": [
+      "Sono stanco oggi.",
+      "Sei molto gentile.",
+      "Lei è la mia amica.",
+      "Siamo a Roma.",
+      "Siete pronti?",
+      "Loro sono italiani."
+    ],
+    "it_pass": [
+      "Sono stato a Milano ieri.",
+      "Sei stato a casa tutto il giorno.",
+      "Lei è stata molto brava.",
+      "Siamo stati in vacanza.",
+      "Siete stati gentili con me.",
+      "Loro sono stati in Italia."
+    ],
+    "cs_pres": [
+      "Dnes jsem unavený.",
+      "Jsi velmi milý.",
+      "Ona je moje přítelkyně.",
+      "Jsme v Římě.",
+      "Jste připraveni?",
+      "Oni jsou Italové."
+    ],
+    "cs_pass": [
+      "Byl jsem včera v Miláně.",
+      "Byl jsi doma celý den.",
+      "Ona byla velmi šikovná.",
+      "Byli jsme na dovolené.",
+      "Byli jste na mě milí.",
+      "Oni byli v Itálii."
+    ]
+  },
+  {
+    "it": "AVERE",
+    "cs": "MÍT",
+    "it_pres": [
+      "Ho una macchina nuova.",
+      "Hai fame adesso?",
+      "Lei ha due gatti.",
+      "Abbiamo una riunione oggi.",
+      "Avete tempo domani?",
+      "Loro hanno una casa grande."
+    ],
+    "it_pass": [
+      "Ho avuto un problema ieri.",
+      "Hai avuto una buona idea.",
+      "Lei ha avuto molta fortuna.",
+      "Abbiamo avuto una bella vacanza.",
+      "Avete avuto problemi?",
+      "Loro hanno avuto un incidente."
+    ],
+    "cs_pres": [
+      "Mám nové auto.",
+      "Máš teď hlad?",
+      "Ona má dvě kočky.",
+      "Dnes máme schůzku.",
+      "Máte zítra čas?",
+      "Mají velký dům."
+    ],
+    "cs_pass": [
+      "Včera jsem měl problém.",
+      "Měl jsi dobrý nápad.",
+      "Ona měla velké štěstí.",
+      "Měli jsme krásnou dovolenou.",
+      "Měli jste problémy?",
+      "Měli nehodu."
+    ]
+  },
+  {
+    "it": "FARE",
+    "cs": "DĚLAT",
+    "it_pres": [
+      "Faccio colazione ogni mattina.",
+      "Cosa fai nel tempo libero?",
+      "Lei fa sport ogni giorno.",
+      "Facciamo una passeggiata insieme.",
+      "Fate sempre del vostro meglio.",
+      "Loro fanno i compiti dopo scuola."
+    ],
+    "it_pass": [
+      "Ho fatto la spesa stamattina.",
+      "Hai fatto bene a venire.",
+      "Lei ha fatto una torta.",
+      "Abbiamo fatto un viaggio bellissimo.",
+      "Avete fatto i compiti?",
+      "Loro hanno fatto tardi ieri sera."
+    ],
+    "cs_pres": [
+      "Každé ráno snídám.",
+      "Co děláš ve volném čase?",
+      "Ona každý den sportuje.",
+      "Jdeme spolu na procházku.",
+      "Vždy děláte, co můžete.",
+      "Po škole dělají domácí úkoly."
+    ],
+    "cs_pass": [
+      "Dnes ráno jsem nakoupil.",
+      "Udělal jsi dobře, že jsi přišel.",
+      "Upekla dort.",
+      "Udělali jsme krásný výlet.",
+      "Udělali jste domácí úkoly?",
+      "Včera večer šli pozdě spát."
+    ]
+  },
+  {
+    "it": "DIRE",
+    "cs": "ŘÍKAT",
+    "it_pres": [
+      "Dico sempre la verità.",
+      "Cosa dici? Non ti sento.",
+      "Lei dice che arriva tardi.",
+      "Diciamo la stessa cosa.",
+      "Cosa dite di questa idea?",
+      "Loro dicono che il film è bello."
+    ],
+    "it_pass": [
+      "Ho detto la verità a tutti.",
+      "Hai detto una cosa importante.",
+      "Lei ha detto di no.",
+      "Abbiamo detto tutto quello che sapevamo.",
+      "Avete detto la verità?",
+      "Loro hanno detto che vengono domani."
+    ],
+    "cs_pres": [
+      "Vždy říkám pravdu.",
+      "Co říkáš? Neslyším tě.",
+      "Říká, že přijde pozdě.",
+      "Říkáme totéž.",
+      "Co říkáte na tento nápad?",
+      "Říkají, že film je hezký."
+    ],
+    "cs_pass": [
+      "Řekl jsem pravdu všem.",
+      "Řekl jsi důležitou věc.",
+      "Ona řekla ne.",
+      "Řekli jsme vše, co jsme věděli.",
+      "Řekli jste pravdu?",
+      "Řekli, že přijdou zítra."
+    ]
+  },
+  {
+    "it": "ANDARE",
+    "cs": "JÍT / JET",
+    "it_pres": [
+      "Vado al lavoro in bicicletta.",
+      "Vai spesso al cinema?",
+      "Lei va a scuola ogni giorno.",
+      "Andiamo al mare questo weekend.",
+      "Andate in vacanza quest'estate?",
+      "Loro vanno in palestra spesso."
+    ],
+    "it_pass": [
+      "Sono andato al supermercato ieri.",
+      "Sei andato dal medico?",
+      "Lei è andata a Milano per lavoro.",
+      "Siamo andati al ristorante sabato.",
+      "Siete andati in vacanza?",
+      "Loro sono andati al concerto ieri."
+    ],
+    "cs_pres": [
+      "Jezdím do práce na kole.",
+      "Chodíš často do kina?",
+      "Ona chodí každý den do školy.",
+      "Tento víkend jedeme k moři.",
+      "Jedete letos v létě na dovolenou?",
+      "Často chodí do posilovny."
+    ],
+    "cs_pass": [
+      "Včera jsem šel do supermarketu.",
+      "Byl jsi u lékaře?",
+      "Odjela do Milána za prací.",
+      "V sobotu jsme šli do restaurace.",
+      "Jeli jste na dovolenou?",
+      "Včera večer šli na koncert."
+    ]
+  },
+  {
+    "it": "SAPERE",
+    "cs": "VĚDĚT",
+    "it_pres": [
+      "So parlare tre lingue.",
+      "Sai dov'è la stazione?",
+      "Lei sa cucinare molto bene.",
+      "Sappiamo già la risposta.",
+      "Sapete a che ora inizia il film?",
+      "Loro sanno la verità."
+    ],
+    "it_pass": [
+      "Ho saputo la notizia stamattina.",
+      "Hai saputo del matrimonio?",
+      "Lei ha saputo la verità.",
+      "Abbiamo saputo tardi della festa.",
+      "Avete saputo del cambiamento?",
+      "Loro hanno saputo tutto."
+    ],
+    "cs_pres": [
+      "Umím mluvit třemi jazyky.",
+      "Víš, kde je nádraží?",
+      "Ona umí velmi dobře vařit.",
+      "Odpověď už známe.",
+      "Víte, v kolik začíná film?",
+      "Oni znají pravdu."
+    ],
+    "cs_pass": [
+      "Dnes ráno jsem se dozvěděl zprávu.",
+      "Dozvěděl ses o svatbě?",
+      "Dozvěděla se pravdu.",
+      "O párty jsme se dozvěděli pozdě.",
+      "Dozvěděli jste se o změně?",
+      "Dozvěděli se vše."
+    ]
+  },
+  {
+    "it": "POTERE",
+    "cs": "MOCI",
+    "it_pres": [
+      "Posso aiutarti con i bagagli.",
+      "Puoi venire alla festa stasera?",
+      "Lei può parlare con il direttore.",
+      "Possiamo partire domani mattina.",
+      "Potete restare a cena?",
+      "Loro possono farcela."
+    ],
+    "it_pass": [
+      "Non ho potuto venire ieri.",
+      "Hai potuto dormire bene?",
+      "Non ha potuto finire il lavoro.",
+      "Abbiamo potuto partire in orario.",
+      "Avete potuto risolvere il problema?",
+      "Loro hanno potuto entrare senza problemi."
+    ],
+    "cs_pres": [
+      "Mohu ti pomoci s kufry.",
+      "Můžeš přijít dnes večer na párty?",
+      "Může mluvit s ředitelem.",
+      "Můžeme odjet zítra ráno.",
+      "Můžete zůstat na večeři?",
+      "Oni to zvládnou."
+    ],
+    "cs_pass": [
+      "Včera jsem nemohl přijít.",
+      "Mohl jsi dobře spát?",
+      "Nemohl dokončit práci.",
+      "Mohli jsme odjet včas.",
+      "Mohli jste vyřešit problém?",
+      "Mohli vstoupit bez problémů."
+    ]
+  },
+  {
+    "it": "VOLERE",
+    "cs": "CHTÍT",
+    "it_pres": [
+      "Voglio imparare l'italiano.",
+      "Vuoi un po' di caffè?",
+      "Lei vuole diventare medico.",
+      "Vogliamo andare al mare.",
+      "Volete venire con noi?",
+      "Loro vogliono una casa più grande."
+    ],
+    "it_pass": [
+      "Ho voluto provare qualcosa di nuovo.",
+      "Hai voluto troppo.",
+      "Lei ha voluto venire con noi.",
+      "Abbiamo voluto aiutare tutti.",
+      "Avete voluto cambiare tutto.",
+      "Loro hanno voluto restare a casa."
+    ],
+    "cs_pres": [
+      "Chci se naučit italsky.",
+      "Chceš trochu kávy?",
+      "Ona chce být lékařkou.",
+      "Chceme jet k moři.",
+      "Chcete jít s námi?",
+      "Chtějí větší dům."
+    ],
+    "cs_pass": [
+      "Chtěl jsem zkusit něco nového.",
+      "Chtěl jsi příliš mnoho.",
+      "Chtěla přijít s námi.",
+      "Chtěli jsme pomoci všem.",
+      "Chtěli jste změnit vše.",
+      "Chtěli zůstat doma."
+    ]
+  },
+  {
+    "it": "VENIRE",
+    "cs": "PŘIJÍT",
+    "it_pres": [
+      "Vengo subito, aspettami!",
+      "Vieni con me al mercato?",
+      "Lei viene a trovarmi ogni settimana.",
+      "Veniamo in treno.",
+      "Venite alla festa stasera?",
+      "Loro vengono dall'Italia."
+    ],
+    "it_pass": [
+      "Sono venuto appena ho potuto.",
+      "Sei venuto a piedi?",
+      "Lei è venuta alla riunione.",
+      "Siamo venuti in macchina.",
+      "Siete venuti tardi ieri sera.",
+      "Loro sono venuti da lontano."
+    ],
+    "cs_pres": [
+      "Hned přijdu, počkej na mě!",
+      "Pojdeš se mnou na trh?",
+      "Každý týden mě přijde navštívit.",
+      "Přijedeme vlakem.",
+      "Přijdete dnes večer na párty?",
+      "Přicházejí z Itálie."
+    ],
+    "cs_pass": [
+      "Přišel jsem, jakmile jsem mohl.",
+      "Přišel jsi pěšky?",
+      "Přišla na schůzku.",
+      "Přijeli jsme autem.",
+      "Včera večer jste přišli pozdě.",
+      "Přijeli zdaleka."
+    ]
+  },
+  {
+    "it": "DOVERE",
+    "cs": "MUSET",
+    "it_pres": [
+      "Devo finire questo lavoro oggi.",
+      "Devi studiare di più.",
+      "Lei deve prendere le medicine.",
+      "Dobbiamo partire alle otto.",
+      "Dovete essere puntuali.",
+      "Loro devono lavorare anche il sabato."
+    ],
+    "it_pass": [
+      "Ho dovuto lavorare tutto il weekend.",
+      "Hai dovuto aspettare molto?",
+      "Lei ha dovuto annullare la riunione.",
+      "Abbiamo dovuto cambiare i piani.",
+      "Avete dovuto pagare una multa?",
+      "Loro hanno dovuto tornare a casa presto."
+    ],
+    "cs_pres": [
+      "Musím dnes dokončit tuto práci.",
+      "Musíš více studovat.",
+      "Musí brát léky.",
+      "Musíme odjet v osm.",
+      "Musíte být dochvilní.",
+      "Musí pracovat i v sobotu."
+    ],
+    "cs_pass": [
+      "Musel jsem pracovat celý víkend.",
+      "Musel jsi dlouho čekat?",
+      "Musela zrušit schůzku.",
+      "Museli jsme změnit plány.",
+      "Museli jste zaplatit pokutu?",
+      "Museli se brzy vrátit domů."
+    ]
+  }
+]
